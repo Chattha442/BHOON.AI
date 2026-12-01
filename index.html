@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Bhoon AI — your helpful AI assistant." />
+  <meta name="theme-color" content="#111827" />
+  <title>Bhoon AI — Your AI Assistant</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="brand-mark">B</div>
+        <span>Bhoon <strong>AI</strong></span>
+      </div>
+      <button class="new-chat" id="newChatBtn">＋ <span>New chat</span></button>
+      <div class="side-label">YOUR CHATS</div>
+      <div id="history" class="history">
+        <p class="history-empty">Your recent chats will appear here.</p>
+      </div>
+      <div class="sidebar-bottom">
+        <div class="profile-dot">B</div>
+        <div><strong>Bhoon AI</strong><small>Personal assistant</small></div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="menu-btn" id="menuBtn" aria-label="Toggle menu">☰</button>
+        <div class="mobile-brand"><span class="mini-mark">B</span> Bhoon AI</div>
+        <span class="top-note"><span class="status-dot"></span> AI assistant</span>
+      </header>
+
+      <section class="chat-area">
+        <div class="welcome" id="welcome">
+          <div class="welcome-mark">B</div>
+          <p class="eyebrow">YOUR EVERYDAY AI ASSISTANT</p>
+          <h1>What can I help<br /><span>you with today?</span></h1>
+          <p class="welcome-copy">Ask a question, explore an idea, or get help with something you're working on.</p>
+          <div class="suggestions">
+            <button class="suggestion" data-prompt="Explain a difficult topic in simple words."><span>✦</span> Explain something</button>
+            <button class="suggestion" data-prompt="Help me write a clear and friendly email."><span>✎</span> Help me write</button>
+            <button class="suggestion" data-prompt="Give me some creative ideas for a project."><span>◇</span> Brainstorm ideas</button>
+            <button class="suggestion" data-prompt="Help me solve this maths problem step by step: "><span>∑</span> Solve a problem</button>
+          </div>
+        </div>
+
+        <div class="messages" id="messages" aria-live="polite"></div>
+        <div class="typing hidden" id="typing"><span></span><span></span><span></span><em>Bhoon AI is thinking…</em></div>
+      </section>
+
+      <footer class="composer-wrap">
+        <form class="composer" id="chatForm">
+          <textarea id="promptInput" rows="1" placeholder="Message Bhoon AI…" aria-label="Message Bhoon AI"></textarea>
+          <button class="send-btn" id="sendBtn" type="submit" aria-label="Send message">↑</button>
+        </form>
+        <p class="disclaimer">Bhoon AI can make mistakes. Check important information.</p>
+      </footer>
+    </main>
+  </div>
+  <script src="/app.js"></script>
+</body>
+</html>
